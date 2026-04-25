@@ -3,7 +3,7 @@
 <h3 align="center">Desarrollador Full Stack | Estudiante de 4to año de Ing. Informática en DuocUC Viña del Mar</h3>
 
 <p align="center">
-  <a href="mailto:benjamincastrodeza@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=benjamincastrodeza@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
